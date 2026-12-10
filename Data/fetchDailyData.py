@@ -9,7 +9,7 @@ if not token:
     raise RuntimeError('Set TUSHARE_TOKEN before running daily data fetch.')
 pro = ts.pro_api(token)
 
-def fetch_all_daily(start_date='20261001', end_date=datetime.now().strftime('%Y%m%d'), save_dir='daily_data'):
+def fetch_all_daily(start_date='20261101', end_date=datetime.now().strftime('%Y%m%d'), save_dir='daily_data'):
     """遍历每一天（含非交易日），通过fut_daily获取全部日线行情数据"""
     os.makedirs(save_dir, exist_ok=True)
 

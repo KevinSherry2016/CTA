@@ -3,6 +3,7 @@
 ### 1.1 各策略月度标准化盈亏表
 
 | 月份     | Trend | Carry | Reversion | Alternative | Portfolio |
+| --- | ---: | ---: | ---: | ---: | ---: |
 | 2026-01 | 10.60 | 1.88   | 2.70      | 14.59       | 11.57    |
 | 2026-02 | -2.37 | 0.21   | -2.26     | -2.53       | -2.70    |
 | 2026-03 | 7.66  | 11.14  | -11.09    | 15.41       | 8.98     |
@@ -13,25 +14,27 @@
 | 2026-08 | 2.51  | 5.93   | 5.12      | -2.83       | 4.17     |
 | 2026-09 | -2.18 | 3.86   | -2.51     | 3.69        | 1.11     |
 | 2026-10 | 3.76  | -1.26  | -1.48     | 6.30        | 2.84     |
-| 2026-11 | 0.53  | -3.81  | 2.84      | -1.15       | -0.62    |
+| 2026-11 | -1.44 | -9.10  | 5.83      | -2.47       | -2.79    |
+| 2026-12 | 0.67  | 0.11   | -1.10     | -0.07       | -0.15    |
 
 
 ### 1.2 年内表现摘要
 
 | 策略        | 年内累计PnL | 年化Sharpe | 年内最大回撤 |
-| Trend       | 20.47      | 1.29       | -9.68      |
-| Carry       | 20.07      | 1.46       | -10.85     |
-| Reversion   | -4.93      | -0.32      | -19.75     |
-| Alternative | 38.33      | 1.84       | -11.94     |
-| Portfolio   | 28.73      | 2.08       | -7.87      |
+| --- | ---: | ---: | ---: |
+| Trend       | 19.17      | 1.10       | -9.68      |
+| Carry       | 14.89      | 0.92       | -22.06     |
+| Reversion   | -3.04      | -0.19      | -19.75     |
+| Alternative | 36.94      | 1.68       | -11.94     |
+| Portfolio   | 26.40      | 1.83       | -7.87      |
 
 
 ## 1.3 月度节奏与行情切换
 
-板块收益为月度复利收益；11月数据截至11月17日。
+板块收益为月度复利收益；数据截至 2026-12-04，12月为截至当日的月内表现。
 
 | 月份| Agriculture | Energy  | Ferrous | NonFerrous | Precious | 行情特征                 |
-| 1月 | +1.72%      | +5.13%  | +1.52%  | +7.02%     | +39.77%  | 开年偏强，贵金属与能化共振 |
+| 1月 | +1.40%      | +5.89%  | +2.55%  | +4.91%     | +33.97%  | 开年偏强，贵金属与能化共振 |
 | 2月 | +1.37%      | -0.90%  | -1.96%  | +0.35%     | -8.77%   | 单边转震荡                |
 | 3月 | +1.46%      | +28.12% | +3.88%  | -3.56%     | -15.73%  | 能化主升，全年趋势最强月   |
 | 4月 | +1.40%      | -0.59%  | +0.97%  | +1.48%     | -0.08%   | 单边行情结束，板块轮动     |
@@ -41,22 +44,27 @@
 | 8月 | +4.13%      | +9.86%  | +9.41%  | +1.93%     | +11.29%  | 全面修复，贵金属、能化和黑色领涨 |
 | 9月 | -2.93%      | +7.25%  | -6.03%  | -0.97%     | -6.90%   | 能化独强，黑色和贵金属回撤 |
 | 10月| -3.62%      | +9.50%  | -1.97%  | -3.13%     | -12.86%  | 能化显著走强，其余板块偏弱，贵金属回撤最深 |
-| 11月| -1.51%      | -11.75% | -0.83%  | -2.27%     | -4.47%   | 能化回撤最深，贵金属转弱，农业、黑色和有色也小幅下跌 |
+| 11月| -0.70%      | -10.15% | +2.74%  | -5.78%     | -10.63%  | 能化和贵金属回撤，有色承压，黑色阶段修复 |
+| 12月| -1.00%      | +0.48%  | -0.11%  | -1.19%     | -1.37%   | 截至12月4日各板块普遍震荡，能化小幅正收益 |
 
 ## 1.4 每月主要赚钱品种
 
+品种贡献按四类策略等波权重合成持仓乘主力连续复权日收益归因，单位为标准化PnL。
+
 | 月份 | 第1名 | 第2名 | 第3名 |
-| 1月 | SN.SHF 锡（NonFerrous）+1.98 | AG.SHF 白银（Precious）+1.71 | AU.SHF 黄金（Precious）+1.31 |
-| 2月 | UR.ZCE 尿素（Agriculture）+0.44 | C.DCE 玉米（Agriculture）+0.37 | CF.ZCE 棉花（Agriculture）+0.34 |
-| 3月 | LH.DCE 生猪（Agriculture）+2.77 | PL.ZCE PET瓶片（Energy）+1.68 | LU.INE 低硫燃料油（Energy）+1.05 |
-| 4月 | HC.SHF 热轧卷板（Ferrous）+0.86 | RB.SHF 螺纹钢（Ferrous）+0.62 | SF.ZCE 硅铁（Ferrous）+0.37 |
-| 5月 | LH.DCE 生猪（Agriculture）+0.62 | SN.SHF 锡（NonFerrous）+0.39 | EB.DCE 苯乙烯（Energy）+0.38 |
-| 6月 | SC.INE 原油（Energy）+0.73 | EB.DCE 苯乙烯（Energy）+0.68 | SA.ZCE 纯碱（Energy）+0.58 |
-| 7月 | SA.ZCE 纯碱（Energy）+0.61 | AO.SHF 氧化铝（NonFerrous）+0.51 | LH.DCE 生猪（Agriculture）+0.48 |
-| 8月 | Y.DCE 豆油（Agriculture）+1.18 | B.DCE 黄大豆2号（Agriculture）+1.09 | M.DCE 豆粕（Agriculture）+0.94 |
-| 9月 | LH.DCE 生猪（Agriculture）+1.04 | CS.DCE 玉米淀粉（Agriculture）+0.92 | CF.ZCE 棉花（Agriculture）+0.54 |
-| 10月| LH.DCE 生猪（Agriculture）+1.12 | AG.SHF 白银（Precious）+0.66 | SH.ZCE 烧碱（Energy）+0.53 |
-| 11月| AD.SHF 铝合金（NonFerrous）+0.55 | LU.INE 低硫燃料油（Energy）+0.42 | PG.DCE 液化石油气（Energy）+0.36 |
+| --- | --- | --- | --- |
+| 1月 | AP.ZCE 苹果（Agriculture）+2.94 | SN.SHF 锡（NonFerrous）+2.58 | I.DCE 铁矿石（Ferrous）+1.93 |
+| 2月 | AP.ZCE 苹果（Agriculture）+2.32 | RM.ZCE 菜粕（Agriculture）+1.39 | SC.INE 原油（Energy）+1.34 |
+| 3月 | LH.DCE 生猪（Agriculture）+2.93 | EG.DCE 乙二醇（Energy）+2.33 | SC.INE 原油（Energy）+2.03 |
+| 4月 | HC.SHF 热轧卷板（Ferrous）+1.64 | RB.SHF 螺纹钢（Ferrous）+1.41 | AP.ZCE 苹果（Agriculture）+1.17 |
+| 5月 | PB.SHF 铅（NonFerrous）+2.43 | I.DCE 铁矿石（Ferrous）+1.53 | AP.ZCE 苹果（Agriculture）+1.39 |
+| 6月 | RB.SHF 螺纹钢（Ferrous）+1.09 | P.DCE 棕榈油（Agriculture）+1.04 | I.DCE 铁矿石（Ferrous）+1.02 |
+| 7月 | FU.SHF 燃料油（Energy）+3.90 | HC.SHF 热轧卷板（Ferrous）+2.87 | SS.SHF 不锈钢（Ferrous）+2.13 |
+| 8月 | Y.DCE 豆油（Agriculture）+2.22 | JD.DCE 鸡蛋（Agriculture）+1.73 | M.DCE 豆粕（Agriculture）+1.57 |
+| 9月 | SM.ZCE 硅锰（Ferrous）+1.87 | JM.DCE 焦煤（Ferrous）+1.72 | MA.ZCE 甲醇（Energy）+1.72 |
+| 10月| AU.SHF 黄金（Precious）+2.05 | P.DCE 棕榈油（Agriculture）+1.94 | AO.SHF 氧化铝（NonFerrous）+1.64 |
+| 11月| P.DCE 棕榈油（Agriculture）+2.27 | FU.SHF 燃料油（Energy）+1.39 | NI.SHF 镍（NonFerrous）+1.23 |
+| 12月| RB.SHF 螺纹钢（Ferrous）+2.17 | I.DCE 铁矿石（Ferrous）+2.05 | HC.SHF 热轧卷板（Ferrous）+1.75 |
 
 
 ### 2 2024 和 2025 的行情与策略表现
